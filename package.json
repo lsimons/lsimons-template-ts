@@ -8,7 +8,7 @@
     "engines": {
         "node": ">=24"
     },
-    "packageManager": "pnpm@12.25.1",
+    "packageManager": "pnpm@12.27.0",
     "bin": {
         "template": "./src/cli.ts"
     },
@@ -35,11 +35,11 @@
         "vitest's peer range (^8.0.0); renovate.json holds vite majors for review."
     ],
     "devDependencies": {
-        "@biomejs/biome": "2.6.9",
+        "@biomejs/biome": "2.6.10",
         "@types/node": "26.6.11",
         "@vitest/coverage-v8": "5.1.2",
         "typescript": "7.0.2",
-        "vite": "8.4.0",
+        "vite": "8.4.1",
         "vitest": "5.1.2"
     }
 }

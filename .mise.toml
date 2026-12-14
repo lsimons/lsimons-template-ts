@@ -29,11 +29,11 @@ lockfile = true
 # matching `minimum_release_age` above), so read the diff of those PRs
 # like any other.
 [tools]
-node = "26.14.0"
+node = "26.15.0"
 # Must match `packageManager` in package.json — corepack and mise both
 # read a version and they must not disagree. Renovate bumps both (mise
 # and npm managers); check that they still match when reviewing its PR.
-pnpm = "12.25.1"
+pnpm = "12.27.0"
 # Used by `mise run audit`; must match `version:` in the workflow's
 # zizmor job. Renovate bumps both (mise manager here, github-actions
 # manager there); check that they still match when reviewing its PR.
@@ -42,7 +42,7 @@ zizmor = "1.33.1"
 # `run:` blocks in workflows, and silently skips that half if shellcheck
 # is missing, so it is pinned here too rather than left to the host.
 actionlint = "1.7.12"
-shellcheck = "0.11.0"
+shellcheck = "0.12.0"
 
 [env]
 _.file = { path = ".env", optional = true }
